@@ -1,0 +1,20 @@
+# Build artifacts and local toolchains
+build/
+*.so
+*.dylib
+*.dll
+*.o
+*.a
+
+# Python bytecode and virtualenvs
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Internal milestone logs & local test scratch
+MILESTONE*.md
+*.log
+*.tmp
+.DS_Store
